@@ -1,0 +1,2 @@
+HDX_APP_IDENTIFIER=test-app-identifier
+HDX_BASE_URL=https://hapi.humdata.org/api/v2
